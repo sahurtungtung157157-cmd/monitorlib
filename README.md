@@ -46,21 +46,29 @@ O MonitorLib descobre quais monitores estão conectados, informa resolução, po
 
 ## Instalação
 
-Execute os comandos a partir da raiz do projeto (a pasta que contém `pyproject.toml`, `README.md` e as pastas `monitorlib/`, `examples/` e `tests/`).
+### Instalação direta do GitHub
 
-Instalação normal:
-
-```powershell
-pip install .
-```
-
-Instalação editável para desenvolvimento, com as ferramentas de teste do extra `dev`:
+Para instalar a versão atual deste repositório, sem precisar clonar o projeto:
 
 ```powershell
-pip install -e ".[dev]"
+python -m pip install git+https://github.com/sahurtungtung157157-cmd/monitorlib.git
 ```
 
-Depois de instalar, importe o pacote:
+### Instalação a partir de um checkout
+
+Se você já clonou ou baixou o projeto, execute na raiz (onde está o `pyproject.toml`):
+
+```powershell
+python -m pip install .
+```
+
+Para desenvolver e executar os testes, instale o checkout em modo editável com as ferramentas do extra `dev`:
+
+```powershell
+python -m pip install -e ".[dev]"
+```
+
+Confirme a instalação importando o pacote:
 
 ```python
 import monitorlib
